@@ -1,5 +1,5 @@
-# Bryan Jay Amero portfolio
+# Moved
 
-A static site served by GitHub Pages at https://kagie2017.github.io/
+This address forwards visitors to https://bjacreatives.github.io/
 
-Edit `index.html` or replace files in the folders beside it, then push to `main`. There is no build step.
+The site code is at https://github.com/bjacreatives/bjacreatives.github.io
